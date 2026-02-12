@@ -1,0 +1,11 @@
+{
+  "name": "bumble-account-system",
+  "version": "1.0.0",
+  "description": "Bumble账号管理系统 - 客户展示 + 员工后台",
+  "scripts": {
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["bumble", "account-management", "crm"],
+  "author": "",
+  "license": "MIT"
+}
